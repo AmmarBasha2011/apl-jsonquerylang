@@ -1,0 +1,20 @@
+{
+  "name": "jsonquerylang",
+  "package": "jsonquerylang",
+  "version": "1.0.0",
+  "title": "مكتبة jsonquerylang — مكتبة jsonquerylang للغة APL للغة APL",
+  "description": "مكتبة jsonquerylang للغة APL. كلمات عربية للغة APL تلف حزمة jsonquerylang.",
+  "entry": "jsonquerylang_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsonquerylang"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsonquerylang"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsonquerylang"
+}
