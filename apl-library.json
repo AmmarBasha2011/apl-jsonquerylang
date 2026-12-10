@@ -3,7 +3,7 @@
  "package": "jsonquerylang",
  "version": "1.0.0",
  "title": "مكتبة jsonquerylang للغة APL",
- "description": "مكتبة jsonquerylang للغة APL. كلمات عربية للغة APL تلف حزمة jsonquerylang.",
+ "description": "لغة استعلام خفيفة لبيانات JSON بأسماء عربية: الخيارات وتحويل الاستعلام إلى نص.",
  "entry": "jsonquerylang_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
